@@ -404,6 +404,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.72,
     "video_file": "podcast_ep45_20261128_090717.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 46,
+    "topic": "The Executive's 'Permission Slip': Navigating Unstated Boundaries and Implicit Authority",
+    "date": "2026-11-29T09:12:46.935780",
+    "duration_sec": 1260.38,
+    "duration_min": 21.01,
+    "video_file": "podcast_ep46_20261129_090136.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
