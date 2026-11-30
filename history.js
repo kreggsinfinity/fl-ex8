@@ -413,6 +413,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.01,
     "video_file": "podcast_ep46_20261129_090136.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 47,
+    "topic": "The Executive's 'Reverse Ask': Unlocking Hidden Needs Through Strategic Questioning",
+    "date": "2026-11-30T10:28:52.362398",
+    "duration_sec": 1329.12,
+    "duration_min": 22.15,
+    "video_file": "podcast_ep47_20261130_101120.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
