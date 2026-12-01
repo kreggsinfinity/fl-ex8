@@ -422,6 +422,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.15,
     "video_file": "podcast_ep47_20261130_101120.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 48,
+    "topic": "The Executive's 'Frame Shift': Redefining Problems for Breakthrough Solutions",
+    "date": "2026-12-01T18:01:19.366069",
+    "duration_sec": 1241.76,
+    "duration_min": 20.7,
+    "video_file": "podcast_ep48_20261201_174616.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
